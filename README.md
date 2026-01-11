@@ -156,6 +156,7 @@ streamlit run vidintel_app.py
 ---
 ## 👨‍💻 Author
 
-**Kush Tokas && Team** 
+**Kush Tokas && Team**
+
 CSAI | AI & Full-Stack Engineering
 
