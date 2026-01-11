@@ -154,24 +154,6 @@ streamlit run vidintel_app.py
    > “What was decided in this meeting?”
 
 ---
-
-## 🎯 Why This Project Is Valuable
-
-VidIntel demonstrates:
-
-* Multimodal AI (speech + vision + language + emotion)
-* LLM agent orchestration
-* RAG-based knowledge systems
-* Real-world EdTech & enterprise AI architecture
-
-This is the same class of system used in:
-
-* AI meeting assistants
-* Lecture analyzers
-* Corporate knowledge engines
-
----
-
 ## 👨‍💻 Author
 
 **Kush Tokas && Team** 
